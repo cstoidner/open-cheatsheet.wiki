@@ -6,13 +6,14 @@ Scope: That document lists all known open decisions to be taken for specificatio
 
 ## Decisions
 
-Decision-1 | &nbsp;
+Decision-1 | Keeping order of SW-list?&nbsp;
 --- | --- 
-**Problem Statement** | &nbsp;
-**Impacted SW Components** | &nbsp;
-**Approach #1** | &nbsp;
-&nbsp;|**Description:**
-&nbsp;|**Implications:**
+**Problem Statement** | Options for order of processing sw-list:Option 2: 
+**Impacted SW Components** | TBD
+**Approach #1** | **Description:** Keeping order inside sw-list from Cloud to enable Cloud operator to dictate the order of processing. 
+&nbsp;|**Implications:** (+) Would allow the cloud operator:<br/>- to manage package dependencies within on package type (1st install debain package foo, 2nd install debian package bar)<br/>- to manage package dependencies beyond package types (1st install debian package foo, 2nd install APAMA package bar)<br/>- to install package type per package type (1st install all debain packages, 2nd install APAMA packages)<br/>TODO: add drawbacks
+**Approach #2** | **Description:** Hardcoding some as best expected order into the agent.<br/>Potential order:<br/> - 1st process per package type ("debian", ...)<br/> - then 2nd per operation ("remove, install").
+&nbsp;|**Implications:** TODO: add benefit and drawbacks
 
 &nbsp;
 &nbsp;
@@ -26,8 +27,7 @@ Decision-2 | &nbsp;
 --- | --- 
 **Problem Statement** | &nbsp;
 **Impacted SW Components** | &nbsp;
-**Approach #1** | &nbsp;
-&nbsp;|**Description:**
+**Approach #1** | **Description:**
 &nbsp;|**Implications:**
 
 &nbsp;
