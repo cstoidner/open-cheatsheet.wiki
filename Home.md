@@ -8,10 +8,10 @@ Scope: That document lists all known open decisions to be taken for specificatio
 
 Decision-1 | Keeping order of SW-list?&nbsp;
 --- | --- 
-**Problem Statement** | Options for order of processing sw-list:Option 2: 
+**Problem Statement** | In which order shall items of sw-list be processed? Shall order from Cloud be kept, or shall thin-edge re-order the list for some reason?
 **Impacted SW Components** | TBD
 **Approach #1** | **Description:** Keeping order inside sw-list from Cloud to enable Cloud operator to dictate the order of processing. 
-&nbsp;|**Implications:** (+) Would allow the cloud operator:<br/>- to manage package dependencies within on package type (1st install debain package foo, 2nd install debian package bar)<br/>- to manage package dependencies beyond package types (1st install debian package foo, 2nd install APAMA package bar)<br/>- to install package type per package type (1st install all debain packages, 2nd install APAMA packages)<br/>TODO: add drawbacks
+&nbsp;|**Implications:** Would allow the cloud operator:<br/>- to manage package dependencies within on package type (Example: 1st install debain package "foo", 2nd install debian package "bar")<br/>- to manage package dependencies beyond package types (1st install debian package "foo", 2nd install APAMA package "bar")<br/>- to install package type per package type (1st install all debain packages, 2nd install APAMA packages)<br/>TODO: add drawbacks
 **Approach #2** | **Description:** Hardcoding some as best expected order into the agent.<br/>Potential order:<br/> - 1st process per package type ("debian", ...)<br/> - then 2nd per operation ("remove, install").
 &nbsp;|**Implications:** TODO: add benefit and drawbacks
 
