@@ -6,8 +6,6 @@ Scope: That document lists all known open decisions to be taken for specificatio
 
 ## Decisions
 
-All use-case above are prefixed with a unique identified (as UC\<i\>), just for easier referencing.
-
 Decision-1 | &nbsp;
 --- | --- 
 **Problem Statement** | &nbsp;
